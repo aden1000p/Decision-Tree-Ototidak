@@ -1,0 +1,121 @@
+jarak_km,berat_kg,cuaca,jenis_layanan,waktu_pickup,jumlah_kendala,status_penanganan
+9,16.8,Hujan,Express,Siang,3,Tepat Waktu
+63,11.9,Hujan,Reguler,Pagi,3,Terlambat
+53,14.2,Cerah,Reguler,Pagi,3,Terlambat
+36,19.2,Cerah,Reguler,Pagi,2,Tepat Waktu
+36,15.9,Hujan,Express,Siang,0,Tepat Waktu
+69,13.9,Hujan,Reguler,Malam,3,Terlambat
+8,14.1,Cerah,Reguler,Pagi,3,Tepat Waktu
+57,7.7,Cerah,Reguler,Malam,3,Terlambat
+17,1.0,Hujan,Reguler,Pagi,2,Tepat Waktu
+9,11.0,Cerah,Reguler,Malam,0,Tepat Waktu
+43,5.5,Ekstrem,Reguler,Malam,2,Terlambat
+79,10.3,Cerah,Reguler,Siang,1,Tepat Waktu
+60,21.4,Cerah,Reguler,Siang,3,Terlambat
+62,6.0,Hujan,Reguler,Malam,1,Terlambat
+58,1.6,Cerah,Reguler,Pagi,1,Tepat Waktu
+64,7.2,Cerah,Reguler,Pagi,0,Tepat Waktu
+42,7.5,Hujan,Reguler,Pagi,3,Tepat Waktu
+12,16.6,Hujan,Reguler,Siang,3,Terlambat
+68,14.0,Cerah,Reguler,Siang,0,Tepat Waktu
+37,19.6,Cerah,Express,Siang,1,Terlambat
+41,16.7,Hujan,Express,Malam,1,Tepat Waktu
+31,10.3,Ekstrem,Reguler,Pagi,1,Tepat Waktu
+16,20.4,Cerah,Reguler,Siang,3,Tepat Waktu
+75,4.3,Cerah,Reguler,Pagi,0,Tepat Waktu
+63,0.8,Cerah,Express,Pagi,1,Tepat Waktu
+52,2.4,Cerah,Reguler,Siang,0,Tepat Waktu
+33,18.1,Cerah,Express,Malam,0,Tepat Waktu
+66,11.7,Hujan,Reguler,Siang,3,Terlambat
+45,4.2,Cerah,Reguler,Pagi,3,Tepat Waktu
+37,12.6,Cerah,Reguler,Siang,0,Tepat Waktu
+37,4.0,Hujan,Express,Pagi,2,Tepat Waktu
+19,17.5,Hujan,Reguler,Malam,0,Tepat Waktu
+9,11.3,Cerah,Reguler,Siang,0,Terlambat
+45,9.6,Hujan,Express,Pagi,1,Tepat Waktu
+72,7.7,Hujan,Reguler,Pagi,0,Terlambat
+7,15.8,Hujan,Reguler,Pagi,1,Tepat Waktu
+69,9.2,Cerah,Reguler,Malam,3,Terlambat
+67,2.4,Cerah,Express,Siang,2,Tepat Waktu
+23,3.1,Ekstrem,Reguler,Siang,2,Terlambat
+51,24.1,Cerah,Express,Siang,1,Tepat Waktu
+15,22.7,Cerah,Reguler,Siang,0,Tepat Waktu
+61,17.6,Cerah,Express,Pagi,0,Tepat Waktu
+57,6.8,Hujan,Express,Malam,1,Terlambat
+30,24.2,Ekstrem,Reguler,Pagi,0,Terlambat
+7,19.5,Cerah,Express,Siang,3,Tepat Waktu
+78,18.0,Ekstrem,Express,Siang,3,Terlambat
+37,11.3,Cerah,Express,Siang,3,Terlambat
+72,7.0,Hujan,Reguler,Malam,2,Terlambat
+55,2.6,Hujan,Reguler,Pagi,2,Terlambat
+63,22.6,Cerah,Reguler,Siang,2,Tepat Waktu
+62,11.5,Cerah,Reguler,Siang,1,Tepat Waktu
+17,5.2,Cerah,Reguler,Siang,2,Tepat Waktu
+30,7.8,Ekstrem,Reguler,Pagi,3,Terlambat
+38,14.6,Hujan,Reguler,Pagi,3,Tepat Waktu
+41,4.6,Ekstrem,Reguler,Pagi,2,Terlambat
+5,21.4,Hujan,Reguler,Pagi,0,Tepat Waktu
+45,19.0,Cerah,Express,Siang,2,Tepat Waktu
+14,18.0,Hujan,Express,Siang,1,Tepat Waktu
+60,10.9,Cerah,Reguler,Siang,2,Terlambat
+55,15.8,Cerah,Reguler,Siang,2,Terlambat
+74,14.7,Hujan,Express,Siang,3,Terlambat
+60,16.3,Hujan,Reguler,Pagi,1,Terlambat
+30,2.3,Cerah,Reguler,Siang,3,Tepat Waktu
+78,10.5,Cerah,Reguler,Pagi,3,Terlambat
+34,1.2,Hujan,Reguler,Pagi,1,Tepat Waktu
+27,12.5,Hujan,Reguler,Siang,1,Tepat Waktu
+73,8.4,Hujan,Express,Siang,2,Terlambat
+31,3.8,Cerah,Reguler,Pagi,3,Tepat Waktu
+8,2.8,Cerah,Reguler,Siang,2,Tepat Waktu
+39,14.8,Cerah,Express,Siang,3,Tepat Waktu
+64,4.4,Hujan,Express,Siang,1,Tepat Waktu
+16,23.1,Hujan,Reguler,Siang,2,Terlambat
+38,14.6,Cerah,Reguler,Siang,1,Tepat Waktu
+12,8.8,Cerah,Reguler,Pagi,3,Tepat Waktu
+56,14.9,Cerah,Reguler,Siang,1,Tepat Waktu
+39,0.8,Hujan,Reguler,Siang,2,Tepat Waktu
+28,24.0,Hujan,Express,Siang,0,Tepat Waktu
+19,12.2,Cerah,Reguler,Siang,3,Tepat Waktu
+46,19.6,Cerah,Reguler,Pagi,1,Tepat Waktu
+54,2.3,Hujan,Express,Siang,1,Tepat Waktu
+76,12.3,Cerah,Reguler,Siang,2,Tepat Waktu
+36,12.4,Hujan,Express,Malam,1,Tepat Waktu
+14,23.5,Cerah,Express,Malam,3,Terlambat
+67,14.4,Cerah,Reguler,Siang,2,Terlambat
+51,11.9,Ekstrem,Reguler,Siang,2,Terlambat
+57,6.8,Cerah,Express,Siang,0,Tepat Waktu
+9,8.4,Cerah,Express,Pagi,0,Tepat Waktu
+26,13.1,Cerah,Express,Malam,1,Tepat Waktu
+62,11.1,Cerah,Reguler,Siang,3,Terlambat
+67,0.7,Cerah,Express,Pagi,3,Tepat Waktu
+36,20.7,Cerah,Reguler,Pagi,2,Tepat Waktu
+65,22.4,Cerah,Reguler,Malam,2,Terlambat
+68,3.7,Cerah,Reguler,Pagi,1,Tepat Waktu
+32,13.9,Hujan,Reguler,Pagi,0,Tepat Waktu
+72,2.9,Hujan,Reguler,Pagi,0,Tepat Waktu
+24,16.9,Cerah,Reguler,Pagi,1,Tepat Waktu
+20,7.2,Cerah,Express,Pagi,1,Tepat Waktu
+55,16.6,Cerah,Reguler,Siang,0,Tepat Waktu
+52,18.2,Hujan,Reguler,Pagi,1,Terlambat
+13,19.3,Hujan,Reguler,Malam,0,Tepat Waktu
+67,2.9,Cerah,Reguler,Malam,2,Terlambat
+17,22.9,Cerah,Express,Pagi,3,Tepat Waktu
+65,5.9,Cerah,Express,Pagi,2,Tepat Waktu
+2,1.1,Cerah,Reguler,Siang,1,Tepat Waktu
+64,14.0,Hujan,Express,Pagi,1,Tepat Waktu
+64,9.4,Cerah,Express,Pagi,1,Tepat Waktu
+63,20.8,Cerah,Reguler,Malam,0,Terlambat
+54,20.2,Cerah,Express,Malam,2,Terlambat
+39,8.1,Cerah,Reguler,Siang,2,Tepat Waktu
+57,23.8,Cerah,Express,Pagi,0,Tepat Waktu
+23,7.4,Hujan,Reguler,Siang,1,Tepat Waktu
+63,13.0,Cerah,Reguler,Siang,1,Tepat Waktu
+45,6.5,Ekstrem,Reguler,Pagi,0,Tepat Waktu
+38,23.4,Cerah,Express,Siang,2,Tepat Waktu
+41,4.3,Hujan,Reguler,Pagi,2,Tepat Waktu
+46,1.3,Ekstrem,Reguler,Pagi,2,Terlambat
+4,11.0,Ekstrem,Reguler,Siang,2,Terlambat
+13,24.8,Hujan,Express,Pagi,3,Tepat Waktu
+21,22.3,Hujan,Reguler,Pagi,3,Terlambat
+11,18.8,Hujan,Express,Malam,2,Terlambat
